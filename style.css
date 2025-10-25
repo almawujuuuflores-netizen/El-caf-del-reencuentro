@@ -1,0 +1,58 @@
+body,html{
+    font-family: Arial, Helvetica, sans-serif;
+    
+    background-color: hsl(346, 92%, 85%);
+
+   margin-left: 40px;
+   margin-right: 40px
+   ;
+
+}
+
+
+
+
+
+
+
+
+
+.Frappes{  
+background-color: #f8f7f7;
+padding: 20px;
+border-radius: 10px;
+text-align: center;   
+}
+
+
+
+.cafefrio{
+background-color: #f8f7f7;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+}
+
+
+
+
+.cafecaliente{
+background-color: #f8f7f7;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+}
+
+
+
+
+
+
+
+
+.postres{
+background-color: #f8f7f7;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+}
